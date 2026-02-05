@@ -18,7 +18,6 @@ GCR Cinema est une application simple et intuitive qui affiche les films populai
 ```
 gcr/
 ├── index.html      # Page principale
-├── details.html    # Page de détails (film spécifique)
 ├── main.js         # Logique principale
 ├── style.css       # Styles de l'application
 └── README.md       # Ce fichier
@@ -57,3 +56,4 @@ L'application utilise `fetch()` pour récupérer la clé API depuis un fichier `
 ## Licence
 
 Libre d'utilisation à titre personnel.
+
